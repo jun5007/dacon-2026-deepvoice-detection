@@ -4,7 +4,7 @@
 
 Competition record for audio deepvoice detection. Source code is unavailable.
 
-[DACON 대회](https://dacon.io/competitions/official/236749/overview/) · [공식 리더보드](https://dacon.io/competitions/official/236749/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
+[DACON 대회](https://dacon.io/competitions/official/236749/overview/) · [데이터](https://dacon.io/competitions/official/236749/data) · [평가 기준](https://dacon.io/competitions/official/236749/overview/evaluation) · [공식 리더보드](https://dacon.io/competitions/official/236749/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
 
 ## 30초 요약 / At a glance
 
@@ -14,6 +14,7 @@ Competition record for audio deepvoice detection. Source code is unavailable.
 | Public | 제출 기록 최고 총점 0.6912324974 |
 | 최종 점수 | 미확인 |
 | 제출 기록 | 2회 |
+| 평가 기준 | 0.9 × ADS + 0.1 × CPS ([공식 설명](https://dacon.io/competitions/official/236749/overview/evaluation)) |
 | 대회 기간 | 2026.08.26 ~ 2026.09.30 |
 | 공개 범위 | 문서 전용 |
 
