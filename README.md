@@ -14,6 +14,7 @@ Competition record for audio deepvoice detection. Source code is unavailable.
 | Public | 제출 기록 최고 총점 0.6912324974 |
 | 최종 점수 | 미확인 |
 | 제출 기록 | 2회 |
+| 대회 기간 | 2026.08.26 ~ 2026.09.30 |
 | 공개 범위 | 문서 전용 |
 
 순위·제출 기록은 2026-12-25 공식 DACON 계정에서 확인했습니다. Public 점수와 최종 순위를 구분합니다.
