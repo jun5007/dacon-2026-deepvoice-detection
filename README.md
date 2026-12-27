@@ -26,6 +26,10 @@ Competition record for audio deepvoice detection. Source code is unavailable.
 
 소스코드가 없어 구체적 파이프라인은 미확인
 
+## 데이터 / Data
+
+[DACON 대회 데이터](https://dacon.io/competitions/official/236749/data)를 사용하는 대회이며, 원본 데이터는 저장소에 포함하지 않습니다.
+
 ## 코드 및 문서 / Repository guide
 
 - [자료 확보 상태](docs/source-availability.md)
@@ -37,6 +41,12 @@ Competition record for audio deepvoice detection. Source code is unavailable.
 ## 검증과 한계 / Verification & limitations
 
 공식 순위 및 제출 기록 확인. 모델 구조·코드·Private 점수와 재현은 미확인.
+
+## 기여와 AI 활용 / Contribution
+
+개인 참가 프로젝트입니다. 직접 작성한 코드가 남아 있지 않아 모델과 구현 내용은 성과로 소개하지 않습니다. 저장소 문서 정리에는 Claude를 사용했습니다.
+
+Individual entry. No source code remains, so no model or implementation is claimed. Claude was used for repository documentation.
 
 ## 공개 원칙 / Data & licensing
 
