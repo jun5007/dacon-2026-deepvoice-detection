@@ -1,3 +1,5 @@
+**한국어 / Original** · [English overview](README_EN.md)
+
 # 2026 Deepvoice Detection
 
 **딥보이스 범죄 대응을 위한 AI 탐지 모델 경진대회** · 개인 참가 · 문서 전용
